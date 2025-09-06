@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merto Shop</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Shared Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="shop.html">Merto</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="apple.html">Apple Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container-fluid py-4">
+    <div class="row">
+      <!-- Sidebar Filters -->
+      <aside class="col-lg-3 col-md-4 mb-4">
+        <div class="bg-white p-4 rounded shadow-sm">
+          <h5 class="fw-bold mb-3">Brands</h5>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="search brands...">
+          </div>
+          <ul class="list-unstyled mb-4" style="max-height: 200px; overflow-y: auto;">
+            <li>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="brandApple">
+                <label class="form-check-label" for="brandApple">Apple <span class="text-muted">(11)</span></label>
+              </div>
+            </li>
+            <li>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="brandAsus">
+                <label class="form-check-label" for="brandAsus">Asus <span class="text-muted">(3)</span></label>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Products -->
+      <div class="col-lg-9 col-md-8">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          
+          <!-- Nike Product -->
+          <div class="col">
+            <div class="card h-100 product-card border-0 rounded shadow-sm">
+              <div class="position-relative">
+                <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/fashion-5-300x300.jpg" class="card-img-top rounded-top" alt="Nike Shoes">
+                <span class="badge bg-warning position-absolute top-0 start-0 m-2">HOT</span>
+                <div class="overlay">
+                  <button class="btn btn-outline-dark rounded-circle me-2"><i class="fas fa-heart"></i></button>
+                  <button class="btn btn-outline-dark rounded-circle"><i class="fas fa-shopping-cart"></i></button>
+                </div>
+              </div>
+              <div class="card-body text-center">
+                <p class="card-title fw-bold mb-1">Nike Air Max Unisex</p>
+                <p class="card-text text-muted mb-0">$148</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Apple Product (links to apple.html) -->
+          <div class="col">
+            <div class="card h-100 product-card border-0 rounded shadow-sm">
+              <div class="position-relative">
+                <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/electronic-30-5-300x300.jpg" class="card-img-top rounded-top" alt="Apple MacBook">
+                <div class="overlay">
+                  <button class="btn btn-outline-dark rounded-circle me-2"><i class="fas fa-heart"></i></button>
+                  <a href="apple.html" class="btn btn-outline-dark rounded-circle"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+              </div>
+              <div class="card-body text-center">
+                <p class="card-title fw-bold mb-1">Apple MacBook Air M1, 13.3 Inch, 8GB RAM</p>
+                <p class="card-text text-muted mb-0">$572</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asus Product -->
+          <div class="col">
+            <div class="card h-100 product-card border-0 rounded shadow-sm">
+              <div class="position-relative">
+                <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/05/electronic-30-6-300x300.jpg" class="card-img-top rounded-top" alt="Asus Laptop">
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2">-35%</span>
+                <div class="overlay">
+                  <button class="btn btn-outline-dark rounded-circle me-2"><i class="fas fa-heart"></i></button>
+                  <button class="btn btn-outline-dark rounded-circle"><i class="fas fa-shopping-cart"></i></button>
+                </div>
+              </div>
+              <div class="card-body text-center">
+                <p class="card-title fw-bold mb-1">Laptop Asus Vivobook 15, 8GB RAM</p>
+                <p class="card-text text-muted mb-0"><del class="text-secondary">$999</del> <span class="fw-bold text-dark">$649</span></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-dark text-white pt-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <img src="https://merto-be87.kxcdn.com/merto/wp-content/uploads/2024/04/logo.png" class="mb-3 w-50">
+          <ul class="list-unstyled">
+            <p class="text-secondary">29 SE 2nd Ave, Miami, Florida 33131, United States<br>United States</p>
+            <p class="text-secondary">info@example.com<br></p>
+            <li><i class="bi bi-telephone-fill me-2 text-secondary"></i> (+92) 3942 7879</li>
+          </ul>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5 class="fw-bold">SHOPPING</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Wishlist</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Shop by Brand</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Offers</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Track order</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Size Guide</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5 class="fw-bold">INFORMATION</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Track Order</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Shipping & Returns</a></li>
+            <li><a href="#" class="text-white text-decoration-none">About us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Help</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5 class="fw-bold">ACCOUNT</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Cart</a></li>
+            <li><a href="#" class="text-white text-decoration-none">My account</a></li>
+            <li><a href="#" class="text-white text-decoration-none">My orders</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Wishlist</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Affiliate Program</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Let's keep in touch</h5>
+          <div class="input-group mb-3">
+            <input type="email" class="form-control" placeholder="enter your email address">
+            <button class="btn btn-outline-secondary" type="button"><i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div>
+            <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-white me-2"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4 border-secondary">
+      <p class="text-center text-secondary mb-0">&copy; 2025 Merto. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
